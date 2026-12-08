@@ -1,0 +1,9 @@
+streamlit>=1.50.0
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.0
+xlsxwriter>=3.2.0
+plotly>=5.20.0
+reportlab>=4.0.0
+# Opsional: mode LLM pada AI Chatbot (jika ANTHROPIC_API_KEY diatur)
+# anthropic>=0.40.0
